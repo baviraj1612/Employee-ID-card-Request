@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>200</order>
+        <published_ref/>
+        <question display_value="reason">0632581b53a58f54876e50c0a0490e0d</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:30:11</sys_created_on>
+        <sys_id>a213949b53a58f54876e50c0a0490e0a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>lost id card</sys_name>
+        <sys_package display_value="Employee ID Card Request in servicenow" source="x_1877542_employ_0">653fc89353a58f54876e50c0a0490e33</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_update_name>question_choice_a213949b53a58f54876e50c0a0490e0a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:30:11</sys_updated_on>
+        <text>lost id card</text>
+        <value>lost_id_card</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=a213949b53a58f54876e50c0a0490e0a"/>
+</record_update>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5ca518df53a58f54876e50c0a0490e41" label="Employee ID Card Request" max_length="40" name="x_1877542_employ_0_employee_id_card_request" type="collection">
+        <element label="name" max_length="40" name="name" type="string"/>
+        <element label="department" max_length="40" name="department" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="finance" sequence="2" value="finance"/>
+                <element inactive_on_update="false" label="hr" sequence="1" value="hr"/>
+                <element inactive_on_update="false" label="it" sequence="0" value="it"/>
+                <element inactive_on_update="false" label="support" sequence="3" value="support"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="reason" max_length="40" name="reason" type="string"/>
+    </element>
+</database>

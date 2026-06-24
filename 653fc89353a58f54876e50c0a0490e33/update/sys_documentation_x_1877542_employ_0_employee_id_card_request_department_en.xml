@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="department" label="department" language="en" table="x_1877542_employ_0_employee_id_card_request">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>department</element>
+            <help/>
+            <hint/>
+            <label>department</label>
+            <language>en</language>
+            <name>x_1877542_employ_0_employee_id_card_request</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-23 06:44:05</sys_created_on>
+            <sys_mod_count>4</sys_mod_count>
+            <sys_name>department</sys_name>
+            <sys_package display_value="Employee ID Card Request in servicenow" source="x_1877542_employ_0">653fc89353a58f54876e50c0a0490e33</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+            <sys_update_name>sys_documentation_x_1877542_employ_0_employee_id_card_request_department_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-23 06:44:09</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

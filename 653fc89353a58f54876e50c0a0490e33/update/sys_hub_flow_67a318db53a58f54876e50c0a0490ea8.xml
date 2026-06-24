@@ -1,0 +1,1237 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=87572000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>employee_id_card_approval_flow</internal_name>
+        <label_cache>[{"name":"Service Catalog_1.request_item.configuration_item.department","label":"Trigger - Service Catalog➛Requested Item Record➛Configuration item (configuration_item)➛Department","reference":"cmn_department","reference_display":"Department","type":"reference","base_type":"reference","parent_table_name":"cmdb_ci","column_name":"department","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":[null]}},{"name":"Service Catalog_1.request_item.configuration_item.name","label":"Trigger - Service Catalog➛Requested Item Record➛Configuration item (configuration_item)➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmdb_ci","column_name":"name","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":[null]}},{"name":"Service Catalog_1.table_name","label":"Trigger - Service Catalog➛Table Name","type":"table_name","base_type":"table_name","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":[null]},"attributes":{"test_input_hidden":"true"}},{"name":"Service Catalog_1.request_item.requested_for.email","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{}},{"name":"Service Catalog_1.request_item.assigned_to.manager","label":"Trigger - Service Catalog➛Requested Item Record➛Assigned to➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"127522e5-0d16-4f69-acf1-65bad9edb945":["approval_conditions"]}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"127522e5-0d16-4f69-acf1-65bad9edb945":["record"],"e559bf48-4bde-48fd-b836-38900925da0d":[null,"record"]},"attributes":{"default_search_field":"number"}},{"name":"127522e5-0d16-4f69-acf1-65bad9edb945.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"5b51c809-6493-4664-8a05-3560c96a8644":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.requested_for","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"requested_for","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":["ah_to"]}},{"name":"Service Catalog_1.request_item.assigned_to.name","label":"Trigger - Service Catalog➛Requested Item Record➛Assigned to➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":[null]}},{"name":"Service Catalog_1.request_item.assigned_to.department","label":"Trigger - Service Catalog➛Requested Item Record➛Assigned to➛Department","reference":"cmn_department","reference_display":"Department","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"department","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":[null]}}]</label_cache>
+        <master_snapshot>118918d753e58f54876e50c0a0490e9b</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Employee ID Card Approval Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>ca8918d753e58f54876e50c0a0490efe</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:32:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>67a318db53a58f54876e50c0a0490ea8</sys_id>
+        <sys_mod_count>83</sys_mod_count>
+        <sys_name>Employee ID Card Approval Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee ID Card Request in servicenow" source="x_1877542_employ_0">653fc89353a58f54876e50c0a0490e33</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_update_name>sys_hub_flow_67a318db53a58f54876e50c0a0490ea8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 06:52:29</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>ddd1ed6b53ad0394876e50c0a0490e8b</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=67a318db53a58f54876e50c0a0490ea8"/>
+    <sys_variable_value action="delete_multiple" query="document_key=67a318db53a58f54876e50c0a0490ea8"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <published_version/>
+        <run_flow_in/>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ca8918d753e58f54876e50c0a0490efe</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 16:12:47</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=67a318db53a58f54876e50c0a0490ea8"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=67a318db53a58f54876e50c0a0490ea8"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=67a318db53a58f54876e50c0a0490ea8^sys_idNOT IN67a318db53a58f54876e50c0a0490eac"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>67a318db53a58f54876e50c0a0490ea8</id>
+        <name>Employee ID Card Approval Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:32:42</sys_created_on>
+        <sys_id>67a318db53a58f54876e50c0a0490eac</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:32:42</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=67a318db53a58f54876e50c0a0490eac"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=67a318db53a58f54876e50c0a0490ea8^sys_idNOT IN00549c1f53a58f54876e50c0a0490e66,14549c1f53a58f54876e50c0a0490ec5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Employee ID Card Approval Flow">67a318db53a58f54876e50c0a0490ea8</model>
+        <model_id>67a318db53a58f54876e50c0a0490ea8</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_67a318db53a58f54876e50c0a0490ea8</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:35:28</sys_created_on>
+        <sys_id>00549c1f53a58f54876e50c0a0490e66</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:56:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=00549c1f53a58f54876e50c0a0490e66"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Employee ID Card Approval Flow">67a318db53a58f54876e50c0a0490ea8</model>
+        <model_id>67a318db53a58f54876e50c0a0490ea8</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_67a318db53a58f54876e50c0a0490ea8</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:35:29</sys_created_on>
+        <sys_id>14549c1f53a58f54876e50c0a0490ec5</sys_id>
+        <sys_mod_count>39</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 06:52:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=14549c1f53a58f54876e50c0a0490ec5"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=67a318db53a58f54876e50c0a0490ea8"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=67a318db53a58f54876e50c0a0490ea8"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=67a318db53a58f54876e50c0a0490ea8^sys_idNOT IN9d2f09e3532d0394876e50c0a0490ecb"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Employee ID Card Approval Flow">67a318db53a58f54876e50c0a0490ea8</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:31:00</sys_created_on>
+        <sys_id>9d2f09e3532d0394876e50c0a0490ecb</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:49:14</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61TUWvbMBD+K0FPG+RBSdpmydsYBALdCk3XlzKMLJ0cUVnyJNmtF/rfp7OVxO3MGHRv0um7u++++/RwIJrloMma3NZmstH2abI1ZEqUCeAM03dtBfGR763iEOP94Vr5QNYPByLvma4RkDP+WDhbGxFB8npQU2JNZSZnxOSDAMlqHT4idluyAivgeQcaeABB1pJpDzHy3Q9vX5X3yhQp8DIdEJDWwd8JvEa8o+2PKSmZESxY155BzpZ3UFaaBTgFrRPgyHpG6ZQ0SHTX+q3ouxpWYn9XmwwZZgplb9I0ndJKCwcm6hwbVsxFfMBqhzdPCgte0RXly/lquZzTxYJSeZlLLjlffprRq9nlKhYcX/QojfBm68M54DmAEQN5/tTCARM3Rp8D+2infqqSPXv1Kxa/oIiTEMfgaeLTNRPKRyHboxDIwnd+0/9urGbMmWkQitYZq/XKI82YtY5SoAtSty//n+Ds3QTnSLCX7qYKykazkAWuluUac3zr+4U74DElC04VRUyMSVbXpfk25ovE/v7s0trHbUGFjsAVHz/Dbm+fbo/r3CjTUUqP2nKmTzcWYue8DqjfgTDRsJiBjg4u9njpXJH9rDGDdAxSr6ybCAHJLBsFOn0tz52qwmceVAOnT/sbbpCmvusEAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=67a318db53a58f54876e50c0a0490ea8^sys_idNOT IN5cc4941f53a58f54876e50c0a0490ec1,97a8d85753e58f54876e50c0a0490e89,c3c7101753e58f54876e50c0a0490e3c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Employee ID Card Approval Flow">67a318db53a58f54876e50c0a0490ea8</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:37:24</sys_created_on>
+        <sys_id>5cc4941f53a58f54876e50c0a0490ec1</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:58:10</sys_updated_on>
+        <ui_id>127522e5-0d16-4f69-acf1-65bad9edb945</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y32/iOBD+V1CeKZcQkgbeqqsq9XR3K7XdfSlVZOwJ+GScbOx0l0P87zeOHUihTVGXVW9X+4Lk8fz4ZuYbx+Z+7XHmTbzzJBvCeDz0Z4Hvh76fRNRPQpiF5/F5SKjv9T1JloCaJdC8ZLh+JKIygvX6FspHTqH3O9FE5PM0GJTwuQKlU65hudmgMuOqEGT1ydmghC64YCVIb3L/0PcKUqJ7DaU3We9t6VUBqSAzEGh4mdNqCVL3ri/Rx7HQG+ubBvt+LiYGrpnznnIjxC2Dx+978FWDZIDRMiIU9L0lkYzovFx5E11WKCiBsA9SrLYaCy61TXRJvir+L7oPh0YvA8yMuiJsl6krUFObHOv5odA8l1aiyUw0hctFtZR/2wxMaSEjldCt0lYK/UFhIBsQFmF2u8i/3DTxrrisk3NoRU6J2K6I1iWfVRqU6QYIqGuyJEXB5TwtyvyR18YIZTmYC1wMMpF/wZiKz+WAUIN7gAUigyuUX9biT6TkJom/0A0ab+rk08+ViWvTcIDTOmebMGopWvJCX6DPR3AIN33H2hntbD3dddq625FW0RQ5WvPzkJ03lr3Aetd2/21cvTMxe3Wj+kfjfWJ8iN8RtV6m0rp2PA26eeokxxA18d+HqA7RD8bU10gKoziM8Oc8C/1gGPgJxElCxz6hSRxHo3DXZIyHiIlAahKFvnd0PeEJeosVk/OGkUeAawwvHLreTYPuRdiOpaoJ5Rg6PBlDg/gHpWjF7/ZqYyV/7nfn+3DZhPsoOR5v16b78XAWj/2EnbHMn52NkjA6IxT8M4iDCCIW0ygIv5n/ftB16LHkGSJlHET7itFsHI5Ba+dt43BlQj05pI/AezASVw7wS4m4gaiXe8f26YYi8f13moqf94ZBO8kArcP7n7wqZQd30wVXdUtf5HBL41RcPgJ+Y/yHxb9P5f20Opgc/mLy/5jJo6iTCvDM6UVzybjBp1p8tmceqAshPt6/9vYbEGXyAZbqfIBcIHMoN5uHwxk4kde3zc3uZlMJUM3sHFGw7bvS2XUW0E3O7rbkjNz0jE71zHy/4fk57++0kwfZeNd3VmE5iG6/M9dTz4KcepOpJ3MJU68/9YxWaghRi1EDwW03atl6vdlYSVUS5yBoLXfWjKxUranoAhiSqpY+kVimO/kp/465dQF6l4j7tzve+vK8XrXtfzqVtX+2kM1TosnEVo63vzvRyb47o1+Ds/dYSLcXbPzM4BH05ml6+A937rr2ahQAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5cc4941f53a58f54876e50c0a0490ec1"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Employee ID Card Approval Flow">67a318db53a58f54876e50c0a0490ea8</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:54:33</sys_created_on>
+        <sys_id>97a8d85753e58f54876e50c0a0490e89</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:56:41</sys_updated_on>
+        <ui_id>9ecbe692-990e-4b1b-adc4-f70e4ca52f7a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9WUUW/aMBSF/wryc5SFZoGWt2kTb2ulreoeqiq6SW7AmmNntgNlVf/7rmMH6KoyhCq1k3jxufa5x9cfuX1gvGIzhtMUJmmaZek4SVL6FfW4uhgnF1hm59OsZBGT0CDttGB+5hYKgaStQHRONGXudFIqbloBm5tQ+AwWhFqMrn21XHJRaZRsdnsXsRY0eVrUbPbwV8luWswFFCjI5Np1G126/tHRcZ8cfiG+69JrtMyl91e6coGSiOG9RVkh9atBGIxYA7ICq/SGzazuSNAI1ZUUm+2OJZeWDJnbe2/4b3I/T9y+GulqJfradpmHaXm5XCpe4lVruZJe8Tl9UYmukZf+Em7OWEMn7DBnUjpDfti6yC5ESFR/X6r1t6HhnMv+dqEoVAliuwJrNS86i8a9RwHkNwQIj4sCGzLPG2hbLhd5q9WK94aUr4kXghZxLdSaghi+kDGU7jIxTQ3iOelfevkGNHfGX8mGDj/2E8l/dS6Lv1u4Re4HQRtMqXlrP5HdCkPgxyiwe3YQhkmxe/yao6jyHlqzR+9zbE9HFRvysTjyTtHRCQeDuYvoT5sXgw/chma+sGN3fJjdoBwD7yRLkjfi1//DTsb3bVDd+7r8A9q6PoTEdLp7+zVwuwdr8pzW3vl0ZGnQH+bB4thsw+EfPtzTqAHPQimBIHdcnr0alx//04/q+/qA3v0BabfERv4HAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=97a8d85753e58f54876e50c0a0490e89"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Employee ID Card Approval Flow">67a318db53a58f54876e50c0a0490ea8</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:50:42</sys_created_on>
+        <sys_id>c3c7101753e58f54876e50c0a0490e3c</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 06:15:24</sys_updated_on>
+        <ui_id>e559bf48-4bde-48fd-b836-38900925da0d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y727bNhB/FUKfPVe2Yzv2vixNFixAuwJJ0GFoCoEizzFbSlQpyokb+F32LHuyHSXKlmJH8ewg6wB/E//d/e7ud6cjPz14gntjrz869gfh5IgO/V635/vH3dEo7I0m/vFw5Hc49VpeTCPAnXQaGIXDGZVZPuaRiH+BexolEtpMRbjGRZpIOv/YsIVNheQaYm/86XPLS6hG6Qa0N354tGTmCQSShiBR0pXRIr7F49uCLg9eq3ULrGQcpqVMpbkF0Gt5cG8g5oA6JlSm0PIiGnNqlJ57Y6MznNBA+YdYzis77lPxHeUd+75v1yeAJjCrwKsMA+eaYppNlWDwITFCxcWMoaF0Z5iSWRT/XmC2ToUJzaQpnYozWYryILFQY7NEMrmaqrvLUuG5iHOr3KJUjMrliBq0PcwMpNbvICFCQUFEkwQ9EiRazUR+GLFE7VuJg/ZEqjtUmorbuE2ZBd5Gz9D2Oc6f5dMfqRbWivcoBg9b4FJEIg+uZ73nLXKHBN8yC6UwzRkRFH7ADSnTIjEnqGEGDu+i5cjqDwZhOAj7w94q7iM24cNwMqBD1luF+o6i2ojqrwFEVMgKbTvrNM2x7crMazz85tzCLNm5Bcry8EXMZMaB/FHCbbLA0TZUSgKNV7ztNvPWzawRdyosd7yChMQogmGTc0LJUrOdNFMgOQD8ooaIlKQYrja5VkQ48JUTLTJXGYmy1OA2gyuG6lv80MAQbNurpMvRqySLC62bPdsY9/9FNu2bOh3eVDJhUKuSIWOVjFlPmBcq41tgKg++PT3dgPCJQt7fLSEOlfz1KjltDP2kWw+24vMKH28y3++xhFjQPxkRzyMGWikTome+5ov8xrsptsGv2HqoOQCxURiTt3QmNP1SiHiTFHtu4n8l8gyQ7sb6eWwnuoM4TJOfiTB7Sb0Emqq4JvGdwjp6cUZOqeZ7yf5TZboURC7hWwYoeEpTEgLEtu4jTYC36zrW097p3MGxa477+6+n/VXzB27cwg37mblbLfvt+v27spJtQedlJSvIvMZuV8umJpKrSjbcs5IN+v3e4FDKqqUsueNdrlWSONv2KWflpMVbRhI/NxW+xbL0HTVyhfEVOYquqVL5Hh6uQM8wSEhxQ6W6DTptXfA8wOocLRYv+K8+UyyzEcCMKmm+BfRlW1w0fpelCY9NcnTnTkkg+Ir1/l4N7UmaKiawI00rzeudMFNsRzf0ob1uPT+wqxU5gzfnycVq+WXzpbhe7pwuDO8EOnhEW9fg/jcdae6MII/7c71p83X+aEWfisxVVqQswCTIE2Cd/u43AJxcFOs73vKs4vxXt2xenwddO/yEES4PanMuDTp7pcE1cr92+yLGwaj0uYdfQ/XXINKgoKmzLVe+d6vbb77lsFozkGbhF2Cmwu7H/cyJa2PWqd6w80Ue3Z63Y3lwacUmy564tQ0Oz28/0oMBb6xv4NeC+zrvBVtAKg8+ei5oei04OrwW/KivBZ//AaUd6kGmGAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c3c7101753e58f54876e50c0a0490e3c"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=67a318db53a58f54876e50c0a0490ea8"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=67a318db53a58f54876e50c0a0490ea8^sys_idNOT INc59790d353e58f54876e50c0a0490ed0"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b6291c9753e58f54876e50c0a0490e47</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Employee ID Card Approval Flow">67a318db53a58f54876e50c0a0490ea8</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:49:45</sys_created_on>
+        <sys_id>c59790d353e58f54876e50c0a0490ed0</sys_id>
+        <sys_mod_count>26</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 06:52:13</sys_updated_on>
+        <ui_id>5b51c809-6493-4664-8a05-3560c96a8644</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8FUNnWdDDUmvfgqQBArQNkAS5NIGwIlc2UUpUSMqOa/jfu9TDMRoHKYocezNnHzOz2vXOU61tWmvu1JkxYll7ix+Pvidqh9HvnVdDhd7CY6rmwgpV5x3ge2uQrQt8qRqptoiTq4vJOWg+ucGnFo2lFC5MI2F7/34mWwnJNQ7sDWjisKi9xe6PkN02mEsoUFLDW6tFvaRywelVhlBGcxaxJM6SOAzjz7OoyJIiinkCCAnljYXno5nJ1w7x33Tp+Ag3I5PS3MmKQt/DZ4s1R6IuQRr0vQpqDlbp7QHRCPy6li/AStSW2nku+dmIX9Q7TlOXWCJ5ZNgHD898GGEPs5USDK8bJ7BHLBRyqGFKtlX9vffhho8ltNKOwyekNdQPGyfaqRgklbcrtbkZCS9F3RkcglIxkIcXWBpD0Vo07sOgxIoa5RU0DQ0nb7Rai66YtFTBUtIjKKXaEKnbrACYEx7QjCC4JPyig+9BC+fiG7Wh4l5mAUawvNtCamc1Wdh3Y8mfWieoNzhYyftpUIJhWjT2jHjWOKje+69X+Gh7d7so/pTGMabTkEfZdFZm8ymwMppmaQF8jryYz9KAtJE7kLmxYHG/f2jDMOE9ShvwatU/qu1H3MUc0jKNwvT0XcyyU3dx4iLePob4nWNwn+8vbyEMw//HcHwMwuT9Ug/eOvJ/voVHt/g9g+n3hiMThoTcOexq/Nd3gS0tgGDH0Ebpn87CC7b/Db/K/ns/BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=67a318db53a58f54876e50c0a0490ea8^sys_idNOT IN2e078d6353e90394876e50c0a0490ec8,5ca211ab532d0394876e50c0a0490e5c,62ecb8ef53690394876e50c0a0490eae,8971d12b532d0394876e50c0a0490e52,8d71d12b532d0394876e50c0a0490e53,90a211ab532d0394876e50c0a0490e5c,90a211ab532d0394876e50c0a0490e5d,a2ecb8ef53690394876e50c0a0490ead,aa078d6353e90394876e50c0a0490ec9,c571d12b532d0394876e50c0a0490e53,e2078d6353e90394876e50c0a0490ec9"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>67a318db53a58f54876e50c0a0490ea8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.configuration_item.department}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 04:55:35</sys_created_on>
+        <sys_id>2e078d6353e90394876e50c0a0490ec8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 04:55:35</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>18b0b6e7-bf79-4139-b1ce-59e66893eda6</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>67a318db53a58f54876e50c0a0490ea8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.configuration_item.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:46:13</sys_created_on>
+        <sys_id>5ca211ab532d0394876e50c0a0490e5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:46:13</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>2ecf7559-bd2a-48d1-99d6-ef43b9c75287</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>67a318db53a58f54876e50c0a0490ea8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 04:11:21</sys_created_on>
+        <sys_id>62ecb8ef53690394876e50c0a0490eae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 04:11:21</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>94de80ad-2bbf-4100-bcb2-c1ba0d7937f0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>67a318db53a58f54876e50c0a0490ea8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.assigned_to.department}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:41:05</sys_created_on>
+        <sys_id>8971d12b532d0394876e50c0a0490e52</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:41:05</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>cd3abfcd-25e3-472f-b7cf-b6ddaaaa797f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>67a318db53a58f54876e50c0a0490ea8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.assigned_to.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:41:05</sys_created_on>
+        <sys_id>8d71d12b532d0394876e50c0a0490e53</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:41:05</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>ece1a03d-bd38-46a4-ac59-081e3b6f2e03</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>67a318db53a58f54876e50c0a0490ea8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.configuration_item.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:46:13</sys_created_on>
+        <sys_id>90a211ab532d0394876e50c0a0490e5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:46:13</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>fa798e81-e745-4811-842e-22e5463c3b67</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>67a318db53a58f54876e50c0a0490ea8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.configuration_item.department}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:46:13</sys_created_on>
+        <sys_id>90a211ab532d0394876e50c0a0490e5d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:46:13</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d541b980-9135-4fdc-9cb0-9c992495a293</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>67a318db53a58f54876e50c0a0490ea8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.table_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 04:11:21</sys_created_on>
+        <sys_id>a2ecb8ef53690394876e50c0a0490ead</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 04:11:21</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>8a576d26-a0f8-46fb-916e-c097c2f06611</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>67a318db53a58f54876e50c0a0490ea8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.table_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 04:55:36</sys_created_on>
+        <sys_id>aa078d6353e90394876e50c0a0490ec9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 04:55:36</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f675c5dc-0c60-4ccc-b9fa-94cdb7c66ff0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>67a318db53a58f54876e50c0a0490ea8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.assigned_to.department}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:41:05</sys_created_on>
+        <sys_id>c571d12b532d0394876e50c0a0490e53</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:41:05</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>cd9ea82e-25d9-4241-a9be-d8aa1a5eeeb8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>67a318db53a58f54876e50c0a0490ea8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.configuration_item.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 04:55:35</sys_created_on>
+        <sys_id>e2078d6353e90394876e50c0a0490ec9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 04:55:35</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>536bb2f7-ec94-4df9-9a9d-618e722c3dec</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=67a318db53a58f54876e50c0a0490ea8"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_67a318db53a58f54876e50c0a0490ea8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:35:30</sys_created_on>
+        <sys_id>50549c1f53a58f54876e50c0a0490ed3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee ID Card Request in servicenow" source="x_1877542_employ_0">653fc89353a58f54876e50c0a0490e33</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:35:30</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_67a318db53a58f54876e50c0a0490ea8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:35:29</sys_created_on>
+        <sys_id>9c549c1f53a58f54876e50c0a0490ec0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee ID Card Request in servicenow" source="x_1877542_employ_0">653fc89353a58f54876e50c0a0490e33</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:35:29</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_67a318db53a58f54876e50c0a0490ea8"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_67a318db53a58f54876e50c0a0490ea8"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>employee_id_card_approval_flow</internal_name>
+        <label_cache>[{"name":"Service Catalog_1.request_item.configuration_item.department","label":"Trigger - Service Catalog➛Requested Item Record➛Configuration item (configuration_item)➛Department","reference":"cmn_department","reference_display":"Department","type":"reference","base_type":"reference","parent_table_name":"cmdb_ci","column_name":"department","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":[null]}},{"name":"Service Catalog_1.request_item.configuration_item.name","label":"Trigger - Service Catalog➛Requested Item Record➛Configuration item (configuration_item)➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmdb_ci","column_name":"name","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":[null]}},{"name":"Service Catalog_1.table_name","label":"Trigger - Service Catalog➛Table Name","type":"table_name","base_type":"table_name","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":[null]},"attributes":{"test_input_hidden":"true"}},{"name":"Service Catalog_1.request_item.requested_for.email","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{}},{"name":"Service Catalog_1.request_item.assigned_to.manager","label":"Trigger - Service Catalog➛Requested Item Record➛Assigned to➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"127522e5-0d16-4f69-acf1-65bad9edb945":["approval_conditions"]}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"127522e5-0d16-4f69-acf1-65bad9edb945":["record"],"e559bf48-4bde-48fd-b836-38900925da0d":[null,"record"]},"attributes":{"default_search_field":"number"}},{"name":"127522e5-0d16-4f69-acf1-65bad9edb945.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"5b51c809-6493-4664-8a05-3560c96a8644":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.requested_for","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"requested_for","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":["ah_to"]}},{"name":"Service Catalog_1.request_item.assigned_to.name","label":"Trigger - Service Catalog➛Requested Item Record➛Assigned to➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":[null]}},{"name":"Service Catalog_1.request_item.assigned_to.department","label":"Trigger - Service Catalog➛Requested Item Record➛Assigned to➛Department","reference":"cmn_department","reference_display":"Department","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"department","usedInstances":{"e559bf48-4bde-48fd-b836-38900925da0d":[null]}}]</label_cache>
+        <master>true</master>
+        <name>Employee ID Card Approval Flow</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Employee ID Card Approval Flow">67a318db53a58f54876e50c0a0490ea8</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:14</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>118918d753e58f54876e50c0a0490e9b</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 06:52:27</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=118918d753e58f54876e50c0a0490e9b"/>
+    <sys_variable_value action="delete_multiple" query="document_key=118918d753e58f54876e50c0a0490e9b"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=118918d753e58f54876e50c0a0490e9b"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=118918d753e58f54876e50c0a0490e9b^sys_idNOT INdd8918d753e58f54876e50c0a0490e9b"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>118918d753e58f54876e50c0a0490e9b</id>
+        <name>Employee ID Card Approval Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:14</sys_created_on>
+        <sys_id>dd8918d753e58f54876e50c0a0490e9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:58:14</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=dd8918d753e58f54876e50c0a0490e9b"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=118918d753e58f54876e50c0a0490e9b^sys_idNOT IN298918d753e58f54876e50c0a0490eb7,d98918d753e58f54876e50c0a0490e9d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Employee ID Card Approval Flow">118918d753e58f54876e50c0a0490e9b</model>
+        <model_id>118918d753e58f54876e50c0a0490e9b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_118918d753e58f54876e50c0a0490e9b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:14</sys_created_on>
+        <sys_id>298918d753e58f54876e50c0a0490eb7</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 06:52:25</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=298918d753e58f54876e50c0a0490eb7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Employee ID Card Approval Flow">118918d753e58f54876e50c0a0490e9b</model>
+        <model_id>118918d753e58f54876e50c0a0490e9b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_118918d753e58f54876e50c0a0490e9b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:14</sys_created_on>
+        <sys_id>d98918d753e58f54876e50c0a0490e9d</sys_id>
+        <sys_mod_count>53</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 06:52:25</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d98918d753e58f54876e50c0a0490e9d"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=118918d753e58f54876e50c0a0490e9b"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=118918d753e58f54876e50c0a0490e9b"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=118918d753e58f54876e50c0a0490e9b^sys_idNOT INe98918d753e58f54876e50c0a0490ede"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Employee ID Card Approval Flow">118918d753e58f54876e50c0a0490e9b</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:15</sys_created_on>
+        <sys_id>e98918d753e58f54876e50c0a0490ede</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:49:22</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61TUWvbMBD+K0FPG+RBSdpmydsYBALdCk3XlzKMLJ0cUVnyJNmtF/rfp7OVxO3MGHRv0um7u++++/RwIJrloMma3NZmstH2abI1ZEqUCeAM03dtBfGR763iEOP94Vr5QNYPByLvma4RkDP+WDhbGxFB8npQU2JNZSZnxOSDAMlqHT4idluyAivgeQcaeABB1pJpDzHy3Q9vX5X3yhQp8DIdEJDWwd8JvEa8o+2PKSmZESxY155BzpZ3UFaaBTgFrRPgyHpG6ZQ0SHTX+q3ouxpWYn9XmwwZZgplb9I0ndJKCwcm6hwbVsxFfMBqhzdPCgte0RXly/lquZzTxYJSeZlLLjlffprRq9nlKhYcX/QojfBm68M54DmAEQN5/tTCARM3Rp8D+2infqqSPXv1Kxa/oIiTEMfgaeLTNRPKRyHboxDIwnd+0/9urGbMmWkQitYZq/XKI82YtY5SoAtSty//n+Ds3QTnSLCX7qYKykazkAWuluUac3zr+4U74DElC04VRUyMSVbXpfk25ovE/v7s0trHbUGFjsAVHz/Dbm+fbo/r3CjTUUqP2nKmTzcWYue8DqjfgTDRsJiBjg4u9njpXJH9rDGDdAxSr6ybCAHJLBsFOn0tz52qwmceVAOnT/sbbpCmvusEAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=118918d753e58f54876e50c0a0490e9b^sys_idNOT IN218918d753e58f54876e50c0a0490ed9,218918d753e58f54876e50c0a0490edd,e18918d753e58f54876e50c0a0490edb"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Employee ID Card Approval Flow">118918d753e58f54876e50c0a0490e9b</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:15</sys_created_on>
+        <sys_id>218918d753e58f54876e50c0a0490ed9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:58:15</sys_updated_on>
+        <ui_id>127522e5-0d16-4f69-acf1-65bad9edb945</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/iOBT9K8jPlE0IpIG3qqhSV/Mhlc68lCoy9g14ZZJM7HSGRfz3uYmdj4GWwop56HZeKvn6Xufcwzn+6MOGCE7G5DKI+jAa9Z256zie4wRD5gQezL1L/9KjzCFdEtMVYGYGLMk4jp+ozIvAZjOF7Ekw6FxTTWWyCN1eBt9yUDoUGlbbLSZzoVJJ119tDUbYUkieQUzGD49dktIMl9eQkfFmZ+pYfJLOQWLqXQVwF7Bep8WYJyxfQYzgquAHWzmxM53bCc5gUQHH6RL4oSHmgDgiKhV0yYrGnOokW5OxznIMZED551iu64yliLXpc0V/KPEvftjrF3kRYGPMclAPQ8uPCUcTJHKKKzOdZzVdCVKsDCUcIppLfd2OmYTPqRZJbEo0ncuqOpH5Kv5kCCH1Aq2fI1cIAtKizwK5aSuaLpPvdxXIGxGXjNgWZcKorEdU60zMc13A2RCQUFK8omkq4kWYZsmTKIsRyqq3kDjoRTL5jt9UYhH3KCtw95BV2rvB+KQMf6WZKJr4iMtg8bZL1FpdS6pU0wpyGH7LCySmMdtCWLJgKCjqWCZSfYVfeQKLedu12p+zg9pijZTMco30FQtR6aXK9zV+ZzwAvHNr5k9T/BGoKsXfW1g7KK3ey2FYzv0q97Ks88lMWLW7h9VuI43cjU6eUXvgvCG127bevNxfUzoMfG+Ify4jz3H7rhOAHwRs5FAW+P5w4DUaQgTYA5Wob6pw7UbzZ9jMj4BRSfvK4ujcVTheBGjlrvCHiRc7Up9WQSvz/okyf3lXd/33JPRc3O+wbCJ7PP8eRxSf+xIL3FdvCx35/bk/cgJ+wSNnfjEIvOEFZeBcgO8OYch9NnS93+Aixz20M/PgGZFGAmT7zlRN7JupNXOaqY5AtWeqGwvrJbjWUuXwuROkrN85Qc5nrcBx3pK33tOViR0UG7QOkn+SPIsPOCBcClUq40UntDJOc8QRICtH/G1Q7hpiF/x/8YP3xw//fz8Mhgel1rqc16pmScxFgVi1XGF2ZlBXUn55eO1h3cMmsEPgoU56KCm6gGy7fdx30plWPc19R1BSv9hzCeo1iqz3mnufLWr7r7kt2knrwcG53vBvzILv5V3DDmotGjXa4jkSRHX7Eb+ZEQN7RsYzEicxzEh3RoqssBBXGcYMBFdPlLHNZrs1kTyjdgG3NWyqOV2rMlOxJXDUZhn9JRKWZrDxc/zH7AhOKv9NcuhMDCn7NFXPqgqn4UXsnX1Tm1Cu9Ne9aJ+Bw7OdgYM/9jvHIyqsnxl4wOHud0ZPPv4EcpflVlMWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=218918d753e58f54876e50c0a0490ed9"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2b3a6335531003003bf1d9109ec58759</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Employee ID Card Approval Flow">118918d753e58f54876e50c0a0490e9b</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:15</sys_created_on>
+        <sys_id>218918d753e58f54876e50c0a0490edd</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:58:15</sys_updated_on>
+        <ui_id>9ecbe692-990e-4b1b-adc4-f70e4ca52f7a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9WUUW/aMBDHvwryc8RCGdDyNlHxtLXSWrGHqoouyQWsOXZmO1CG+t13jh2gtGN020Mr5cX/O1/+d/ld7jaM52zMcNSHYb8/GPR7cdynJy16+UUvvsBscD4aZCxiEkqkTAvme2IhFUjaEkTtRJMlTicl56YSsJ6FwAQsCDXv3PpotuAi1yjZ+O4+YhVoqmlRs/HmIHSqKQEpCkq9DYZeMmnXldfomDQJXvu8f7dz5QNK585PHDF8sChzJCMFCIMRK0HmYJVes7HVNQkaIb+WYr3NWHBpqSBzuQ+G/6TXnscur0DqLEMf2x6TMCwvF5c0qxuqnNlah9RsoXiGxs8kxwJqYSf7mk+4rixX0l/xXfvbStSlvPIjYdsC7bchpTZkAivXp3Me2ihuFmr1tXU55bIZSQgKlYHYnsBazdPaOj8blgLVaw0EIFBgScWTEqqKy3lSabXkTUHyV3bngg7dQqgVGTF8LruQuWa6NGroTkm/bOQZaO4Kf6EydPkxYmZtJgKM2fVHg01+1M6d7zb0lfjRuCuZ5pX9RC9YYmjhMQobcHYUtmG6g6vgKPKkQd/s7cBz+F8N/AkeWuCnzkRn1pp42VpLPpZky6IPHNIfgr7WbgN6xzcgKKeswHAQx+9pC/xy//USvBXg9/6Bf0C/KI5hNxrt+FoBt3vIx8+Zbyq/GvwTHLTgf/MWnhoKoKdKCQR5SDh9zw/T4CvQffbf6P74ntD+1x/8W2H7d0Tf/wIhAzVC0AgAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=218918d753e58f54876e50c0a0490edd"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Employee ID Card Approval Flow">118918d753e58f54876e50c0a0490e9b</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:15</sys_created_on>
+        <sys_id>e18918d753e58f54876e50c0a0490edb</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 06:15:51</sys_updated_on>
+        <ui_id>e559bf48-4bde-48fd-b836-38900925da0d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bOBD9FULPXle2Yzt2XzaNN9gA6RZIgi6KphAokrLZUqJKUnHcIP+y37JftkOJsuTLOladoimQN3F4OzM6Zzjkx3uPU2/s9UfH/iCMjvDQ73V7vn/cHY3C3ijyj4cjv0Ox1/ISHDMYiWeBkdC8xSLL2zTmye/sDsepYG0iY+ijXKcCL97vGEJmXFDFEm/88VPLS7GC1Q1T3vh+rWtfeAKHTMDQa7mJ1SxS29RG8WTq2hdu/FVplIra/Xstj90ZllAGG0dYaNbyYpxQbKRaeGOjMjAohum7RCxqI+40/wabHPu+b/sjBh4Qu6tXawYuMoU5mmCDYf+MmEy5oWQmOWG68J2yCGfCnNZtxYB3qeEyKaYYHIpythRZnPxVeO8tFyh/BFgyDSBYav1LzBJ+dDWT88sS5RlP8lC4TiEJFssWNhCwMDMWz73HBIthoSDGaQphDFIlb3k+GbDE7amARjsScg6baj5N2phY4G0IJ26fgX2Sm99jxa0Xb2EZmGyBCx7znBCeDbn30PL0Qp8KrHXlHsQ1+JpZcIWzzq2giIydQhRPzQnsecucBw8tR3l/MAjDQdgf9ipOjUhEh2E0wEPSq2g0xwAkxupLwGLMRY38nU2y52ib8nsPLCW/zxMiMsrQ3yWoXTgd8UMpBcPJGvOvAemrMxuTiv3d3ex3lg36z7glk1ewEhmJ4D+KBcJoCckazYyhHBl8YYO4Rhr+VhtdS8SdV7UZLbSQGYozbWCYgR6D1RQ+FCMAtu3VRHf0fCXn6OCsk61c+SU0+fQC7NBdSZ0NVvJ4SEhNd5uyayy5PXYvJffm9HQLliaHSv/7ZPVyqvxypwreSauou0okSRc1Vt9kvt8jKbJu/GZ4sogJU1KaEGL1Je+kN95NMYz9AcWUXDCGLPAxeoNvucKfiyVepcWYm6TRkhMGojE28mNr6A6SUKevETcHrXrJsJbJyooXEpL6+QSdYkUPWvuDzFS5ELpkXzMGC8+wRiFjiT2EgDiMtlf32Ewebs/vCOxG4P795//jtRIPGLhHGA5zs1lG3IO6y4xYEHeDyS4nzkws1jLin9dvL6p8ODwwHw76/d7gJSEenBDTOe1SJdPU+fa0SbE0Wg9KjsDntvT5sEygRztZSGhFu6IQrOXP+/srpm7ht4FQDBZyGnTaqlBLAFk/fnh4grphD3zLq2hRsF6WONdxO7VQSbL873K6JpqJ6wHtV9rxDyrRT7SWhEONrWvl+JybGRTYWyrrXndVZVCn85zS29V2XnU/A9UVd/UGoouuGFZkdsaZsL86yeIwl8mqGAncpVSwJgFXyj+X2jsPW5AT7rEqfPfTylHF29qaleY0CUBiubw2xeWOKkbRedHfsER/HFolNUuT7VCdzDZsF/W5+WlfiazTUGQF1ZzGrkFYK5dVZBy8WkH/cnodfHpxHRTMdr7lm/+Amr6/+6pIViohnYWfGTE1iawXbieuXtvUy46RDd9LH0dcKudqiXebD00uuYOXl9OfLoqnJz/dmYSZv0Kcp36k2WPzksdrbzSNn2iOXp5ofj59f+gTzaf/AKRXRzHtGgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e18918d753e58f54876e50c0a0490edb"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=118918d753e58f54876e50c0a0490e9b"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=118918d753e58f54876e50c0a0490e9b^sys_idNOT IN658918d753e58f54876e50c0a0490ed6"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b6291c9753e58f54876e50c0a0490e47</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Employee ID Card Approval Flow">118918d753e58f54876e50c0a0490e9b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:15</sys_created_on>
+        <sys_id>658918d753e58f54876e50c0a0490ed6</sys_id>
+        <sys_mod_count>28</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 06:52:27</sys_updated_on>
+        <ui_id>5b51c809-6493-4664-8a05-3560c96a8644</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K8jPASWBsMFbBatUqVulturLWkU39g1Yc+LUdqAM8d93nYQPrUxdtT7uDZ97fe85Jz5iy3TtqtrZe31hrVyUbPr9KWCy9Bj93rISCmRTxnUppJO6TBsgYCtQtS98KSqlN4i9q3lvBkb0bvG5RuuoRUhbKdg8vN3Jl1IJg932CgztcGjYdPtbSQoalIeQRxMe8WE8HsZhGH8eRdl4mEWxGALCkAYqyFBR62xPu3fdIMEf9bhN5XHrjCwX3fm6m3K3B7URnlUUBgxfHJYCiU8OymLACigFOG02B8QgiJtSHYGlLB2NY775xcqftDBOEt+YI0nk2BYPx7RzsIXzOTggKjV3tela+VJLjrY1R2AOtXKzU6xtuKm81PaKg0ztb2tVF+W31hF2GLD/YITUlkhg5ZV66p2O/G6p17d7lpeybFzpikpzUIcTOPIuq53ns2WosKBBaQFVRY6mldEr2VwmLsVgoegwyJVe01L/GgfAPfEBGQuDS8LnDfwARnoVX2kMXW5pZmAlT5uXS+PIJmS7gNmNnSmw9iiS3E2fa0+xldyJS1t//BVuZOUuaPMKOx274HUQTjKw3UbxpySOMemHIhr3R/l40geeR/1xkoGYoMgmo2RAbEkvqNQ6cLjbPdZhOBQtSg/pVWA+auz70jWBJE+iMDmfrtH4XLrO5OqdkYrfiJT/nn+ZqDAM/0fqnyMlbdoGodPWLP/ARD35+LQ7D15zaYnavceu9v9AvrChxyX5KbTW5ocXdcR2vwAwB89oywYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=118918d753e58f54876e50c0a0490e9b^sys_idNOT IN1a1741e353e90394876e50c0a0490e27,3253d12f532d0394876e50c0a0490e5d,3481952b532d0394876e50c0a0490eda,3881952b532d0394876e50c0a0490ed9,5e1741e353e90394876e50c0a0490e27,7c81952b532d0394876e50c0a0490ed9,921741e353e90394876e50c0a0490e28,b253d12f532d0394876e50c0a0490e5c,d21741e353e90394876e50c0a0490e27,d61741e353e90394876e50c0a0490e28,fa53d12f532d0394876e50c0a0490e5c"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>118918d753e58f54876e50c0a0490e9b</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.table_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 04:55:51</sys_created_on>
+        <sys_id>1a1741e353e90394876e50c0a0490e27</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 04:55:51</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>8a576d26-a0f8-46fb-916e-c097c2f06611</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>118918d753e58f54876e50c0a0490e9b</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.configuration_item.department}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:49:24</sys_created_on>
+        <sys_id>3253d12f532d0394876e50c0a0490e5d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:49:24</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d541b980-9135-4fdc-9cb0-9c992495a293</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>118918d753e58f54876e50c0a0490e9b</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.assigned_to.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:41:20</sys_created_on>
+        <sys_id>3481952b532d0394876e50c0a0490eda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:41:20</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>ece1a03d-bd38-46a4-ac59-081e3b6f2e03</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>118918d753e58f54876e50c0a0490e9b</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.assigned_to.department}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:41:20</sys_created_on>
+        <sys_id>3881952b532d0394876e50c0a0490ed9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:41:20</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>cd3abfcd-25e3-472f-b7cf-b6ddaaaa797f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>118918d753e58f54876e50c0a0490e9b</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.configuration_item.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 04:55:51</sys_created_on>
+        <sys_id>5e1741e353e90394876e50c0a0490e27</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 04:55:51</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>536bb2f7-ec94-4df9-9a9d-618e722c3dec</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>118918d753e58f54876e50c0a0490e9b</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.assigned_to.department}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:41:20</sys_created_on>
+        <sys_id>7c81952b532d0394876e50c0a0490ed9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:41:20</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>cd9ea82e-25d9-4241-a9be-d8aa1a5eeeb8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>118918d753e58f54876e50c0a0490e9b</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 04:55:51</sys_created_on>
+        <sys_id>921741e353e90394876e50c0a0490e28</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 04:55:51</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>94de80ad-2bbf-4100-bcb2-c1ba0d7937f0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>118918d753e58f54876e50c0a0490e9b</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.configuration_item.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:49:24</sys_created_on>
+        <sys_id>b253d12f532d0394876e50c0a0490e5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:49:24</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>fa798e81-e745-4811-842e-22e5463c3b67</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>118918d753e58f54876e50c0a0490e9b</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.configuration_item.department}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 04:55:51</sys_created_on>
+        <sys_id>d21741e353e90394876e50c0a0490e27</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 04:55:51</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>18b0b6e7-bf79-4139-b1ce-59e66893eda6</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>118918d753e58f54876e50c0a0490e9b</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.table_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 04:55:51</sys_created_on>
+        <sys_id>d61741e353e90394876e50c0a0490e28</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 04:55:51</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f675c5dc-0c60-4ccc-b9fa-94cdb7c66ff0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>118918d753e58f54876e50c0a0490e9b</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.configuration_item.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 05:49:24</sys_created_on>
+        <sys_id>fa53d12f532d0394876e50c0a0490e5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 05:49:24</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>2ecf7559-bd2a-48d1-99d6-ef43b9c75287</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=118918d753e58f54876e50c0a0490e9b"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_118918d753e58f54876e50c0a0490e9b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:14</sys_created_on>
+        <sys_id>2d8918d753e58f54876e50c0a0490eb3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee ID Card Request in servicenow" source="x_1877542_employ_0">653fc89353a58f54876e50c0a0490e33</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:58:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_118918d753e58f54876e50c0a0490e9b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:15</sys_created_on>
+        <sys_id>a58918d753e58f54876e50c0a0490ebe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee ID Card Request in servicenow" source="x_1877542_employ_0">653fc89353a58f54876e50c0a0490e33</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request in servicenow">653fc89353a58f54876e50c0a0490e33</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:58:15</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_118918d753e58f54876e50c0a0490e9b"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_118918d753e58f54876e50c0a0490e9b"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>67a318db53a58f54876e50c0a0490ea8</sys_id>
+        <latest_snapshot>118918d753e58f54876e50c0a0490e9b</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=67a318db53a58f54876e50c0a0490ea8^sys_idNOT IN4e8918d753e58f54876e50c0a0490eff"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan/>
+        <plan_id>67a318db53a58f54876e50c0a0490ea8</plan_id>
+        <snapshot>118918d753e58f54876e50c0a0490e9b</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 06:58:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4e8918d753e58f54876e50c0a0490eff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 06:58:17</sys_updated_on>
+        <trigger display_value="">ca8918d753e58f54876e50c0a0490efe</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=67a318db53a58f54876e50c0a0490ea8"/>
+</record_update>
